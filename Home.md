@@ -16,3 +16,4 @@ Features Implemented
 * Support for large text files
 
 [https://github.com/preedman/MyEditor/releases/tag/v0.3](Release 0.3)
+
